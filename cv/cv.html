@@ -11,8 +11,8 @@
 <style>
   @page { size:A4; margin:0; }
   * { margin:0; padding:0; box-sizing:border-box; }
-  body { font:400 9.8pt/1.4 Arial, Helvetica, sans-serif; color:#1a1a1a; background:#fff; }
-  .page { width:210mm; min-height:297mm; padding:10mm 15mm 6mm; }
+  body { font:400 9.5pt/1.36 Arial, Helvetica, sans-serif; color:#1a1a1a; background:#fff; }
+  .page { width:210mm; min-height:297mm; padding:9mm 15mm 3mm; }
   a { color:inherit; text-decoration:none; }
 
   header { display:flex; justify-content:space-between; align-items:flex-start; gap:8mm; }
@@ -23,13 +23,13 @@
   .photo { width:27mm; height:31mm; flex:none; border:1px solid #d9d9d9; border-radius:2px; background:#f2f2f2; overflow:hidden; }
   .photo img { width:100%; height:100%; object-fit:cover; object-position:50% 8%; }
 
-  h2 { margin-top:3.8mm; padding-bottom:1.2mm; border-bottom:1px solid #777; font-size:10pt; font-weight:700; text-transform:uppercase; letter-spacing:.02em; }
+  h2 { margin-top:3.3mm; padding-bottom:1.2mm; border-bottom:1px solid #777; font-size:10pt; font-weight:700; text-transform:uppercase; letter-spacing:.02em; }
   h2 + * { margin-top:2.2mm; }
 
   .row { display:flex; justify-content:space-between; gap:6mm; align-items:baseline; }
   .row .when { font-weight:700; white-space:nowrap; }
   .row .when--plain { font-weight:400; color:#555; white-space:nowrap; }
-  .item { margin-bottom:2.4mm; }
+  .item { margin-bottom:2mm; }
   .tech { color:#5a5a5a; }
   ul { margin-top:.8mm; padding-left:5mm; }
   li { margin-bottom:.5mm; }
@@ -51,7 +51,7 @@
   </header>
 
   <h2>Professional Summary</h2>
-  <p>Software developer and Computer Science student who builds mobile and web apps end to end. Delivered TindahanTrack, a paid, offline-first stock and sales app now used by a real sari-sari store, and Flutter apps that run computer vision on the phone. Seeking a software developer job.</p>
+  <p>Computer Science student and software developer with hands-on experience building mobile and web applications, integrating backend services, and running machine learning on the phone. Built TindahanTrack alone, a paid, offline-first inventory and sales app now used daily by a local store. Experienced in Flutter, Supabase, Python, and on-device computer vision. Seeking a software developer role.</p>
 
   <h2>Education</h2>
   <div class="row"><b>Biliran Province State University - BS Computer Science</b><span class="when">2023 - Present</span></div>
@@ -60,18 +60,18 @@
   <div class="item">
     <div class="row"><p><b>Freelance App Developer</b> | Self-employed, Naval, Biliran</p><span class="when">2026 - Present</span></div>
     <ul>
-      <li>Built TindahanTrack alone for a paying sari-sari store, so the owner records sales, utang, and stock even without signal.</li>
-      <li>Decided every feature (utang, tingi, barcode scanning, two phones on one account), set up the Supabase backend, and tested each version on a real phone.</li>
+      <li>Developed TindahanTrack alone for a paying sari-sari store, an offline-first inventory and sales app that lets the owner manage sales, customer credit (utang), and stock without an internet connection.</li>
+      <li>Designed every feature, implemented barcode scanning and the Supabase integration, and tested each version on physical Android devices.</li>
     </ul>
   </div>
 
   <h2>Projects</h2>
   <div class="item">
     <p><b>IntelliGuide</b> | Assistive Obstacle Detection App | Thesis | 2026 - Present</p>
-    <p class="tech">Tech: Flutter, YOLOv8 Nano, CNN+ViT, YOLO26 Nano, TensorFlow Lite, OpenStreetMap, Hive</p>
+    <p class="tech">Tech: Flutter, YOLOv8 Nano, CNN-ViT, YOLO26 Nano, TensorFlow Lite, OpenStreetMap, Hive</p>
     <ul>
-      <li>Developing the app and its on-device detection pipeline, so visually impaired users hear and feel obstacles in their path.</li>
-      <li>Added a CNN+ViT check on unsure detections and a YOLO26 Nano second opinion, so warnings stay accurate fully offline.</li>
+      <li>Developing an assistive navigation app with on-device object detection that warns visually impaired users of obstacles through audio and vibration alerts.</li>
+      <li>Integrated YOLOv8 Nano detection with a CNN-ViT check and a YOLO26 Nano second opinion on uncertain detections, keeping warnings accurate while fully offline.</li>
     </ul>
   </div>
   <div class="item">
@@ -86,22 +86,23 @@
     <p><b>QuiteScan</b> | QR Attendance System | Individual Project | 2025</p>
     <p class="tech">Tech: HTML, CSS, JavaScript, PHP, MySQL · live at quitescan.onrender.com</p>
     <ul>
-      <li>Built end to end alone, so students sign in and out with a QR code instead of a paper sheet.</li>
-      <li>Set IN/OUT from each student's last movement and debounced repeat scans, so one scan makes one record.</li>
+      <li>Independently developed a QR-based attendance system that lets students record attendance by scanning a QR code instead of signing a paper sheet.</li>
+      <li>Implemented IN/OUT tracking from each student's last movement and duplicate-scan prevention, so every scan makes exactly one accurate record.</li>
     </ul>
   </div>
 
   <h2>Technical Skills</h2>
   <div class="skills">
-    <p><b>Languages:</b> Dart, Python, JavaScript, PHP, SQL, HTML, CSS</p>
-    <p><b>Frameworks:</b> Flutter, Django, TensorFlow Lite, YOLOv8, OpenCV, PyTorch</p>
-    <p><b>Data:</b> Supabase, MySQL, Hive</p>
-    <p><b>Tools:</b> Git, GitHub, Google Colab, Kaggle, OpenStreetMap, REST APIs</p>
+    <p><b>Programming Languages:</b> Dart, Python, JavaScript, PHP, SQL, HTML, CSS</p>
+    <p><b>Frameworks &amp; Libraries:</b> Flutter, Django, PyTorch, TensorFlow Lite, OpenCV</p>
+    <p><b>Machine Learning:</b> YOLOv8, YOLO26, CNN-ViT, Computer Vision</p>
+    <p><b>Databases &amp; Backend:</b> Supabase, MySQL, Hive</p>
+    <p><b>Tools &amp; Platforms:</b> Git, GitHub, Google Colab, Kaggle, OpenStreetMap, REST APIs</p>
   </div>
 
   <h2>Certifications and Awards</h2>
-  <div class="row"><p><b>Best Emerging Markets Machine Learning Architect Award (International)</b> - BiPSU</p><span class="when--plain">May 2026</span></div>
   <div class="row"><p><b>Introduction to AI Literacy and Responsible Use</b> - CHED ACHIEVE × Mapúa University</p><span class="when--plain">Sep 2026</span></div>
+  <div class="row"><p><b>Best Emerging Markets Machine Learning Architect Award (International)</b> - BiPSU</p><span class="when--plain">May 2026</span></div>
   <div class="row"><p><b>Networking Basics</b> - Cisco Networking Academy</p><span class="when--plain">May 2026</span></div>
   <div class="row"><p><b>Immersion Program in Information Technology</b> - University of Danang, Vietnam</p><span class="when--plain">Mar 2026</span></div>
 </div>
