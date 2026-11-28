@@ -35,8 +35,9 @@ Each browser/size combination checks the following:
 19. Section switch: a menu link lands its section's heading just under the nav bar, updates the address, and moves focus to the section
 20. Work grid: all nine projects render, four show at first, "Show all" reveals all nine, and pressing it again goes back to four
 21. Desktop sidebar: the collapse button narrows it to icons and back
+22. Home: from further down the page, the Home link returns to the very top with the profile in view
 
-**Latest result (28 Nov 2026, after the case-study redesign and the validator fixes): 10/10 combinations PASS.**
+**Latest result (29 Nov 2026, after the new loading screen, the hero lights, and the Home link): 10/10 combinations PASS.**
 
 ```
 chrome phone-360     PASS      edge phone-360     PASS
@@ -75,6 +76,8 @@ Rows 13–16 came from the design polish pass (hero, project cards, skill groups
 | 19 | With JavaScript off, the project list and contact list were empty, and "Send me a message" did nothing | Work, Contact | Added `<noscript>` fallbacks listing the projects, email, and GitHub; the message button is hidden without JavaScript. |
 | 20 | The slideshow's Next button sat at the bottom-right of the section, exactly where the floating Mochi button is, so on phones Mochi could cover it | Work, Trainings slideshows | The arrow buttons now sit on the left, before the counter. |
 | 21 | On a real phone the portrait came after the name and buttons, so the first screen showed text only | Hero, phones and tablets | The portrait now comes first above the intro below 1024px; desktop keeps it on the right. |
+| 22 | The new loading screen set each letter's delay with an inline `style` (6 validator errors) | Loading screen | The delays moved into the stylesheet (`:nth-child`), so the HTML has no inline styles again. |
+| 23 | Going back to the profile meant knowing the logo was a link | Sidebar, phone menu | Added a Home link (00) at the top of both menus. It highlights while the hero is on screen; the hero has no id of its own, so the script watches the hero element for the `#top` link. Now checked by the automated test (check 22). |
 
 ## Manual checks on a real device
 

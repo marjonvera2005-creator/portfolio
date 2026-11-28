@@ -92,11 +92,20 @@ const shots = process.argv.includes('--shots');
       // Desktop sidebar: the collapse button narrows it to icons and back
       c.sideToggle = sz.width < 1024 ? true : await page.evaluate(async () => {
         const nav = document.querySelector('.nav'), btn = document.getElementById('sideBtn'), w0 = nav.offsetWidth;
-        btn.click(); await new Promise(r => setTimeout(r, 300));
+        btn.click(); await new Promise(r => setTimeout(r, 600));
         const w1 = nav.offsetWidth, shut = btn.getAttribute('aria-expanded') === 'false';
-        btn.click(); await new Promise(r => setTimeout(r, 300));
+        btn.click(); await new Promise(r => setTimeout(r, 600));
         return w1 < w0 && shut && nav.offsetWidth === w0 && btn.getAttribute('aria-expanded') === 'true';
       });
+      // Home: the first menu link goes back to the top, where the profile is
+      c.homeLink = await page.evaluate(async () => {
+        const home = document.querySelector('#navLinks a[href="#top"], #sheet a[href="#top"]');
+        if (!home) return false;
+        scrollTo(0, 2000); await new Promise(r => setTimeout(r, 200));
+        home.click(); await new Promise(r => setTimeout(r, 900));
+        return scrollY < 5 && document.querySelector('.hero').getBoundingClientRect().top < innerHeight / 2;
+      });
+      await page.evaluate(() => scrollTo(0, 0));
       // Slideshows: Next moves the track and the counter, Previous brings it back.
       // Previous starts disabled, except on a looping (data-autoplay) slider, which has no start.
       c.sliders = [];
@@ -212,7 +221,7 @@ const shots = process.argv.includes('--shots');
     if (c.burger && !(c.sheetOpens && c.sheetClosesOnLink)) bad.push('sheet broken');
     if (!c.heroIntro) bad.push('hero intro hidden/clipped');
     for (const k of ['sectionSwitch', 'detailOpens', 'detailImgOk', 'detailNoHScroll', 'detailClosesEsc', 'lightboxOpens', 'lightboxCloses', 'formRejectsBadEmail', 'deepLink', 'returnsToCard',
-      'workShowAll', 'sideToggle', 'botVisible', 'botOpens', 'botPanelFits', 'botChipAnswers', 'botTypedAnswers', 'botProjectAnswers', 'botWhyHire', 'botHonestUnknown', 'botFallback', 'botClosesEsc', 'botYieldsToMsg']) if (!c[k]) bad.push(k + ' FAILED');
+      'workShowAll', 'sideToggle', 'homeLink', 'botVisible', 'botOpens', 'botPanelFits', 'botChipAnswers', 'botTypedAnswers', 'botProjectAnswers', 'botWhyHire', 'botHonestUnknown', 'botFallback', 'botClosesEsc', 'botYieldsToMsg']) if (!c[k]) bad.push(k + ' FAILED');
     if (c.workCards !== 9) bad.push('work cards ' + c.workCards);
     if (c.sliders.length) bad.push('slideshow broken: ' + c.sliders.join(', '));
     if (!c.themeToggles) bad.push('theme toggle FAILED');
