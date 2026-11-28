@@ -78,12 +78,13 @@
     if (!('IntersectionObserver' in window)) return;
     var vis = {};
     var io = new IntersectionObserver(function (en) {
-      en.forEach(function (e) { vis[e.target.id] = e.isIntersecting ? e.intersectionRatio : 0; });
+      en.forEach(function (e) { vis[e.target.id || 'top'] = e.isIntersecting ? e.intersectionRatio : 0; });
       var bi = -1, best = 0;
       ids.forEach(function (id, i) { var v = vis[id] || 0; if (v > best) { best = v; bi = i; } });
       links.forEach(function (a, i) { if (i === bi) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current'); });
     }, { rootMargin:'-120px 0px -50% 0px', threshold:[0,.15,.4,.75,1] });
-    ids.forEach(function (id) { var s = document.getElementById(id); if (s) io.observe(s); });
+    // Home (#top) is an empty marker above the hero, so watch the hero itself.
+    ids.forEach(function (id) { var s = id === 'top' ? $('.hero') : document.getElementById(id); if (s) io.observe(s); });
   })();
 
   /* ── Desktop sidebar: collapse to icons, and remember the choice ───── */
