@@ -844,34 +844,74 @@ section[tabindex='-1']:focus { outline:none; }
 .trait b { font-size:17px; font-weight:700; letter-spacing:-.01em; margin-top:7px; }
 
 /* ═══ JOURNEY ═════════════════════════════════════════════════════════ */
-/* One row per year, separated by rules like the sidebar index. The year
-   is set large in outline type, the same treatment as the hero name.
-   Phones: the small year label above each entry instead. */
-.jr { border-top:1px solid var(--line); }
-.jr__row { display:grid; grid-template-columns:1fr; gap:6px 40px; padding:clamp(22px,3vw,34px) 0; border-bottom:1px solid var(--line); }
-.jr__yr { display:none; }
-.jr__when { font:500 11.5px/1.4 var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--accent); }
-.jr__t { margin-top:6px; font-size:clamp(20px,2.2vw,24px); font-weight:700; letter-spacing:-.02em; line-height:1.2; }
-.jr__p-txt { margin-top:8px; color:var(--muted); font-size:16px; line-height:1.7; max-width:62ch; }
+/* From Marjon's mockup: a year card (icon, year, subtitle), a glowing
+   timeline node, and a story card with an icon tile and project tags.
+   A banner for what comes next closes it. Phones stack the year card
+   above its story and drop the timeline line. */
+.jr { position:relative; display:grid; gap:18px; }
+.jr__row { display:grid; grid-template-columns:1fr; gap:12px; }
+.jr__yr {
+  display:flex; align-items:center; gap:16px; padding:16px 20px; border-radius:18px;
+  background:linear-gradient(135deg, color-mix(in srgb, var(--accent) 12%, var(--surface)), var(--surface));
+  border:1px solid color-mix(in srgb, var(--accent) 35%, var(--line));
+}
+.jr__yic { flex:none; display:grid; place-items:center; color:var(--accent); }
+.jr__yic svg { width:36px; height:36px; }
+.jr__bic svg { width:28px; height:28px; }
+.jr__ytx { display:flex; flex-direction:column; }
+.jr__ytx b { font-size:clamp(34px,4vw,46px); font-weight:900; letter-spacing:-.03em; line-height:1; }
+.jr__ytx span { margin-top:4px; font-size:15px; font-weight:600; color:var(--accent); }
+.jr__node { display:none; }
+.jr__card {
+  position:relative; display:flex; gap:18px; align-items:flex-start; padding:20px 22px; border-radius:18px; overflow:hidden;
+  background:var(--surface); border:1px solid color-mix(in srgb, var(--accent) 28%, var(--line));
+  transition:border-color var(--t-ui) var(--ease-soft), box-shadow var(--t-ui) var(--ease-soft);
+}
+/* Diagonal accent lines in the top-right corner, as in the mockup */
+.jr__card::after {
+  content:''; position:absolute; top:0; right:0; width:70px; height:70px; pointer-events:none;
+  background:repeating-linear-gradient(135deg, transparent 0 7px, color-mix(in srgb, var(--accent) 35%, transparent) 7px 9px);
+  -webkit-mask-image:linear-gradient(225deg, #000, transparent 70%); mask-image:linear-gradient(225deg, #000, transparent 70%);
+}
+.jr__row:hover .jr__card { border-color:color-mix(in srgb, var(--accent) 60%, var(--line)); box-shadow:0 10px 30px -14px color-mix(in srgb, var(--accent) 60%, transparent); }
+.jr__bic {
+  flex:none; width:52px; height:52px; display:grid; place-items:center; border-radius:14px; color:var(--accent);
+  background:color-mix(in srgb, var(--accent) 12%, var(--surface-2));
+}
+.jr__body { min-width:0; }
+.jr__t { font-size:clamp(19px,2vw,22px); font-weight:700; letter-spacing:-.02em; line-height:1.2; }
+.jr__p-txt { margin-top:8px; color:var(--muted); font-size:15.5px; line-height:1.65; max-width:68ch; }
 .jr__ps { margin-top:14px; display:flex; flex-wrap:wrap; gap:8px; }
 .jr__p {
-  padding:7px 14px; border-radius:999px; border:1px solid var(--line-2); font-size:14px; font-weight:600; color:var(--text);
-  transition:border-color var(--t-ui) var(--ease-soft), color var(--t-ui) var(--ease-soft);
+  padding:6px 14px; border-radius:999px; border:1px solid var(--accent); font-size:13.5px; font-weight:600; color:var(--accent);
+  background:color-mix(in srgb, var(--accent) 8%, transparent);
+  transition:background var(--t-ui) var(--ease-soft), color var(--t-ui) var(--ease-soft);
 }
-.jr__p:hover { border-color:var(--accent); color:var(--accent); }
-@media (min-width:768px) {
-  .jr__row { grid-template-columns:minmax(150px,.32fr) minmax(0,1fr); align-items:start; }
-  .jr__yr {
-    display:block; font-size:clamp(56px,7vw,92px); font-weight:900; line-height:.9; letter-spacing:-.02em;
-    color:transparent; -webkit-text-stroke:1.4px var(--line-2);
-    transition:-webkit-text-stroke-color var(--t-ui) var(--ease-soft);
+.jr__p:hover { background:var(--accent); color:#0A0A0A; }
+.jr__next {
+  margin-top:22px; display:flex; flex-wrap:wrap; align-items:center; gap:16px 22px; padding:20px 24px; border-radius:18px;
+  background:linear-gradient(90deg, color-mix(in srgb, var(--accent) 14%, var(--surface)), var(--surface) 70%);
+  border:1px solid color-mix(in srgb, var(--accent) 40%, var(--line));
+}
+.jr__nic { flex:none; display:grid; place-items:center; color:var(--accent); }
+.jr__nic svg { width:34px; height:34px; }
+.jr__nx { flex:1 1 260px; min-width:0; }
+.jr__nlbl { font:500 11.5px/1 var(--mono); letter-spacing:.16em; text-transform:uppercase; color:var(--accent); }
+.jr__nt { margin-top:6px; font-size:clamp(20px,2.4vw,26px); font-weight:800; letter-spacing:-.02em; }
+.jr__ns { margin-top:4px; font-style:italic; color:var(--muted); }
+@media (min-width:900px) {
+  /* The timeline: a glowing line down the middle column, a ring per year */
+  .jr::before {
+    content:''; position:absolute; top:24px; bottom:24px; left:calc(250px + 26px); width:2px; border-radius:2px;
+    background:linear-gradient(transparent, var(--accent) 8%, var(--accent) 92%, transparent);
+    box-shadow:0 0 12px color-mix(in srgb, var(--accent) 60%, transparent);
   }
-  .jr__row:hover .jr__yr { -webkit-text-stroke-color:var(--accent); }
-  .jr__when { display:none; }
-  .jr__t { margin-top:4px; }
+  .jr__row { grid-template-columns:250px 54px minmax(0,1fr); gap:0; align-items:center; }
+  .jr__node {
+    display:block; justify-self:center; position:relative; z-index:1; width:20px; height:20px; border-radius:50%;
+    background:var(--bg); border:3px solid var(--accent); box-shadow:0 0 14px color-mix(in srgb, var(--accent) 70%, transparent);
+  }
 }
-@supports not ((-webkit-text-stroke: 1px red)) { .jr__yr { color:var(--line-2); } }
-.jr__row--next .jr__yr { -webkit-text-stroke-color:var(--accent); }
 
 /* ═══ AWARDS ══════════════════════════════════════════════════════════ */
 /* The international award is featured: certificate + story + photos. */
