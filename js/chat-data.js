@@ -130,17 +130,17 @@ var CHAT = {
     { id: 'unlisted',
       // Common tools that are NOT on Marjon's skills list. Listed before
       // "skills" so a tie ("does Marjon know React?") gets the honest answer.
-      keys: ['react', 'angular', 'vue', 'svelte', 'nextjs', 'node', 'nodejs', 'express', 'laravel', 'flask', 'spring', 'java', 'kotlin', 'swift', 'csharp', 'dotnet', 'typescript', 'ruby', 'rails', 'golang', 'rust', 'aws', 'azure', 'docker', 'kubernetes', 'firebase', 'mongodb', 'postgres', 'postgresql', 'wordpress', 'figma', 'unity'],
-      answer: 'That one isn’t on Marjon’s skills list, so I can’t confirm it. Marjon’s main tools are web (HTML, CSS, JavaScript, PHP, MySQL), Flutter and Dart, and Python computer vision. Ask Marjon directly about anything else.',
+      keys: ['angular', 'vue', 'svelte', 'nextjs', 'express', 'laravel', 'flask', 'spring', 'java', 'kotlin', 'swift', 'csharp', 'dotnet', 'ruby', 'rails', 'golang', 'rust', 'aws', 'azure', 'docker', 'kubernetes', 'firebase', 'mongodb', 'wordpress', 'figma', 'unity'],
+      answer: 'That one isn’t on Marjon’s skills list, so I can’t confirm it. Marjon’s main tools are web (HTML, CSS, JavaScript, PHP, MySQL, React, TypeScript, Node.js, Django), Flutter and Dart with Supabase, and Python computer vision. Ask Marjon directly about anything else.',
       actions: [{ type: 'goto', value: 'capabilities', label: 'See all skills' }, { type: 'message', label: 'Ask Marjon' }],
       next: ['skills', 'why'] },
 
     { id: 'skills',
-      keys: ['skill', 'tech', 'technology', 'technologies', 'stack', 'language', 'programming', 'tool', 'know', 'can do', 'html', 'css', 'javascript', 'php', 'mysql', 'flutter', 'dart', 'python', 'yolo', 'opencv', 'tensorflow', 'ai', 'ml', 'machine learning', 'frontend', 'backend', 'mobile', 'web'],
+      keys: ['skill', 'tech', 'technology', 'technologies', 'stack', 'language', 'programming', 'tool', 'know', 'can do', 'html', 'css', 'javascript', 'php', 'mysql', 'flutter', 'dart', 'python', 'yolo', 'opencv', 'tensorflow', 'react', 'typescript', 'node', 'nodejs', 'django', 'supabase', 'postgres', 'postgresql', 'sqlite', 'vite', 'git', 'ai', 'ml', 'machine learning', 'frontend', 'backend', 'mobile', 'web'],
       answer: 'Marjon’s skills fall into three groups:<ul>' +
-        '<li><b>Web &amp; systems:</b> HTML5, CSS3, JavaScript, PHP, MySQL, schema design, REST APIs, auth &amp; sessions, QR encode/decode</li>' +
-        '<li><b>Mobile:</b> Flutter, Dart, TensorFlow Lite, OpenStreetMap, on-device inference, offline-first apps, GPS, Hive storage</li>' +
-        '<li><b>AI &amp; vision:</b> Python, YOLOv8, YOLO26 Nano, OpenCV, Google Colab, Kaggle, dataset annotation, model evaluation, PyTorch → ONNX → TFLite</li></ul>',
+        '<li><b>Web &amp; systems:</b> HTML5, CSS3, JavaScript, PHP, MySQL, React, TypeScript, Vite, Node.js, Django, Supabase, PostgreSQL, Leaflet maps, schema design, REST APIs, auth &amp; sessions, QR encode/decode, Git &amp; GitHub</li>' +
+        '<li><b>Mobile:</b> Flutter, Dart, TensorFlow Lite, OpenStreetMap, on-device inference, offline-first apps, GPS, Hive storage, SQLite, barcode scanning</li>' +
+        '<li><b>AI &amp; vision:</b> Python, YOLOv8, YOLO26 Nano, OpenCV, Google Colab, Kaggle, dataset annotation, model evaluation, PyTorch → ONNX → TFLite, CNN-ViT hybrid, EfficientNetB0, ResNet-50, image classification, face recognition, Jupyter Notebook</li></ul>',
       actions: [{ type: 'goto', value: 'capabilities', label: 'See all skills' }],
       next: ['projects', 'awards', 'availability'] },
 
