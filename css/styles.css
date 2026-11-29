@@ -1572,3 +1572,78 @@ section[tabindex='-1']:focus { outline:none; }
   .ab__stats > div:nth-child(even) { border-left:1px solid var(--line); }
   .ab__stats > div:nth-child(n+3) { border-top:1px solid var(--line); }
 }
+
+/* ═══ MOCKUP PASS 2 (hero, Beyond, Contact, footer) ═══ */
+/* Hero: diagonal light streaks and dot fields behind everything */
+.hero::before, .hero::after { content:''; position:absolute; pointer-events:none; z-index:-1; }
+.hero::before {
+  inset:-20% -10%;
+  background:
+    linear-gradient(115deg, transparent 84.5%, color-mix(in srgb, var(--accent) 40%, transparent) 85%, transparent 85.6%),
+    linear-gradient(115deg, transparent 88%, color-mix(in srgb, var(--accent) 22%, transparent) 88.4%, transparent 89%),
+    linear-gradient(115deg, transparent 11%, color-mix(in srgb, var(--accent) 22%, transparent) 11.4%, transparent 12%),
+    radial-gradient(60% 45% at 95% 95%, color-mix(in srgb, var(--accent) 20%, transparent), transparent 70%),
+    radial-gradient(40% 35% at 0% 20%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 70%);
+  filter:blur(1px);
+  -webkit-mask-image:linear-gradient(115deg, #000, transparent 30%, transparent 70%, #000); mask-image:linear-gradient(115deg, #000, transparent 30%, transparent 70%, #000);
+}
+.hero::after {
+  left:0; top:30%; width:140px; height:220px;
+  background-image:radial-gradient(color-mix(in srgb, var(--accent) 45%, transparent) 1.3px, transparent 1.8px); background-size:16px 16px;
+  -webkit-mask-image:linear-gradient(90deg, #000, transparent); mask-image:linear-gradient(90deg, #000, transparent);
+}
+.hero__type span { -webkit-text-stroke-color:color-mix(in srgb, var(--accent) 38%, var(--line-2)); }
+.hero__hl { color:var(--accent); }
+.hero__role i { font-style:normal; color:var(--accent); margin:0 .5em; }
+.hero__photo img { box-shadow:0 0 0 10px color-mix(in srgb, var(--accent) 10%, transparent), 0 0 50px -6px color-mix(in srgb, var(--accent) 70%, transparent); }
+.hero__award {
+  border-color:color-mix(in srgb, var(--accent) 45%, var(--line));
+  box-shadow:0 0 30px -14px color-mix(in srgb, var(--accent) 70%, transparent);
+}
+.hero__award-ic { background:color-mix(in srgb, var(--accent) 12%, var(--surface-2)); }
+
+/* Buttons: a glowing orange gradient, and orange outline buttons with icons */
+.btn--glow, .btn--glow:hover {
+  background:linear-gradient(135deg, #FFB347, #FF6B2C); color:#111; opacity:1;
+  box-shadow:0 10px 30px -10px color-mix(in srgb, var(--accent) 80%, transparent);
+}
+.btn--glow:hover { filter:brightness(1.06); }
+.btn--line { border-color:color-mix(in srgb, var(--accent) 70%, transparent); gap:9px; }
+.btn--line > svg:first-child { color:var(--accent); }
+.btn--line:hover { border-color:var(--accent); background:color-mix(in srgb, var(--accent) 10%, transparent); }
+
+/* Beyond: orange filter chips, a glowing frame around the reel, orange controls */
+.bc__chip { border-color:color-mix(in srgb, var(--accent) 45%, var(--line-2)); color:var(--text); }
+.bc__chip:hover { border-color:var(--accent); color:var(--text); }
+.bc__chip[aria-pressed='true'] { background:linear-gradient(135deg, #FFB347, #FF6B2C); color:#111; box-shadow:0 8px 22px -10px var(--accent); }
+.bc__chip span { color:var(--muted); }
+.reel__stage {
+  padding:clamp(10px,1.6vw,20px); border-radius:26px; border:1.5px solid color-mix(in srgb, var(--accent) 70%, transparent);
+  box-shadow:0 0 0 1px color-mix(in srgb, var(--accent) 15%, transparent), 0 0 46px -12px color-mix(in srgb, var(--accent) 75%, transparent), inset 0 0 40px -20px color-mix(in srgb, var(--accent) 60%, transparent);
+}
+.slider__btn { border-color:color-mix(in srgb, var(--accent) 60%, var(--line-2)); }
+.slider__btn:hover { border-color:var(--accent); background:color-mix(in srgb, var(--accent) 12%, transparent); }
+
+/* Contact: glowing rows with a round icon, orange labels and a chevron */
+.ct__row {
+  border-radius:16px; border-color:color-mix(in srgb, var(--accent) 38%, var(--line));
+  background:linear-gradient(90deg, color-mix(in srgb, var(--accent) 7%, var(--surface)), var(--surface) 70%);
+}
+.ct__row:hover { border-color:var(--accent); background:linear-gradient(90deg, color-mix(in srgb, var(--accent) 14%, var(--surface)), var(--surface) 75%); box-shadow:0 10px 30px -16px var(--accent); }
+.ct__ic { width:46px; height:46px; border-radius:50%; color:var(--accent); border-color:color-mix(in srgb, var(--accent) 45%, var(--line)); background:color-mix(in srgb, var(--accent) 10%, var(--surface-2)); }
+.ct__ic svg { width:21px; height:21px; }
+.ct__k { color:var(--accent); }
+.ct__go {
+  margin-left:auto; flex:none; width:34px; height:34px; border-radius:50%; display:grid; place-items:center;
+  border:1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); color:var(--text);
+  transition:transform var(--t-ui) var(--ease), background var(--t-ui) var(--ease-soft);
+}
+.ct__row:hover .ct__go { transform:translateX(3px); background:var(--accent); color:#111; }
+.ct__send { gap:10px; }
+.btn--mail { padding:8px 10px 8px 8px; gap:14px; box-shadow:0 0 26px -10px color-mix(in srgb, var(--accent) 80%, transparent); }
+.btn__tile { width:40px; height:40px; border-radius:12px; display:grid; place-items:center; background:linear-gradient(135deg, #FFB347, #FF6B2C); color:#111; }
+.btn__go { width:30px; height:30px; border-radius:50%; display:grid; place-items:center; background:var(--accent); color:#111; }
+
+/* Footer: the motto between the name and the place */
+.ftr { border-top-color:color-mix(in srgb, var(--accent) 35%, var(--line)); }
+.ftr__motto i { font-style:normal; color:var(--accent); margin:0 .5em; }

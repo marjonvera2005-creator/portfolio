@@ -44,7 +44,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%230A0A0A'/%3E%3Cpath d='M7 14V7h7M33 26v7h-7' fill='none' stroke='%23FF6B2C' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M12.5 28V13l7.5 9 7.5-9v15' fill='none' stroke='%23fff' stroke-width='3.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 
 <!-- ?v= makes browsers fetch the new file after a change; bump it on every update -->
-<link rel="stylesheet" href="css/styles.css?v=20261129k">
+<link rel="stylesheet" href="css/styles.css?v=20261129n">
 <!-- Apply the remembered sidebar state before the first paint, so it doesn't jump -->
 <script>try { if (localStorage.getItem('mv_side') === 'collapsed') document.documentElement.setAttribute('data-side', 'collapsed'); } catch (e) {}</script>
 <!-- Without JavaScript the loading screen could never leave, so it never shows -->
@@ -206,14 +206,14 @@
       <span class="hero__name">MARJON<span class="hero__shine">MARJON</span></span>
     </div>
     <div class="hero__intro">
-      <h1 class="hero__h1" id="heroName">Marjon C. Vera</h1>
-      <p class="hero__role">Full-stack · Mobile · Computer vision</p>
+      <h1 class="hero__h1" id="heroName">Marjon <span class="hero__hl">C. Vera</span></h1>
+      <p class="hero__role">Full-stack <i aria-hidden="true">•</i> Mobile <i aria-hidden="true">•</i> Computer vision</p>
       <p class="hero__lede">I build systems that watch, verify, and guide, from QR attendance records to on-device obstacle detection.</p>
       <div class="hero__cta">
-        <a class="btn btn--solid" href="#work">View my work
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
-        <a class="btn" href="#contact">Get in touch</a>
-        <a class="btn" href="cv/Marjon-Vera-CV.pdf" target="_blank" rel="noopener">Resume
+        <a class="btn btn--solid btn--glow" href="#work">View my work
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--line" href="#contact"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>Get in touch</a>
+        <a class="btn btn--line" href="cv/Marjon-Vera-CV.pdf" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Resume
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
       </div>
       <a class="hero__award" href="#awards">
@@ -579,7 +579,7 @@
   <!-- ═══ BEYOND THE CODE ═══ -->
   <section class="sec sec--band wrap" id="beyond">
     <div class="sec__head" data-rv>
-      <h2 class="h2" data-type>Beyond the code</h2>
+      <h2 class="h2" data-type data-hl="code">Beyond the code</h2>
       <p class="lede">Away from the keyboard: my trip to Da Nang, Vietnam, chasing waterfalls, and time in the gym. Select any photo to see it full size.</p>
       <p class="motto">Life outside the editor.<svg class="motto__line" viewBox="0 0 220 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12C48 5 118 2 217 6c-62 1-118 3-168 8"/></svg></p>
     </div>
@@ -614,13 +614,12 @@
   <section class="sec wrap" id="contact">
     <div class="ct__grid">
       <div class="rv-d1" data-rv>
-        <h2 class="ct__big" data-type>Let's work<br>together</h2>
+        <h2 class="ct__big" data-type data-hl="together">Let's work<br>together</h2>
         <p class="ct__sub">Looking for the next problem worth solving.</p>
         <p class="motto">Your idea, built right.<svg class="motto__line" viewBox="0 0 220 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12C48 5 118 2 217 6c-62 1-118 3-168 8"/></svg></p>
         <p class="ct__p">I'm open to internships and junior developer roles where I can contribute to web systems, mobile apps, and computer-vision work.</p>
         <div class="ct__cta">
-          <a class="btn btn--solid" href="mailto:marjonvera2005@gmail.com?subject=Portfolio%20enquiry">Email me directly
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></a>
+          <a class="btn btn--line btn--mail" href="mailto:marjonvera2005@gmail.com?subject=Portfolio%20enquiry"><span class="btn__tile"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span>Email me directly<span class="btn__go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
         </div>
       </div>
 
@@ -633,7 +632,7 @@
             <li>LinkedIn: <a href="https://www.linkedin.com/in/marjon-vera-372a663b5/">linkedin.com/in/marjon-vera-372a663b5</a></li>
           </ul>
         </noscript>
-        <button class="btn ct__send" id="msgOpen" type="button">Send me a message →</button>
+        <button class="btn btn--line ct__send" id="msgOpen" type="button"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></svg>Send me a message <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       </div>
     </div>
   </section>
@@ -642,6 +641,7 @@
 <footer class="ftr">
   <div class="wrap ftr__in">
     <p>© <span id="yr">2026</span> Marjon C. Vera</p>
+    <p class="ftr__motto">Build <i aria-hidden="true">•</i> Innovate <i aria-hidden="true">•</i> Create</p>
     <p>Naval, Biliran · Philippines</p>
     <p><a href="#top">Back to top ↑</a></p>
   </div>
@@ -741,7 +741,7 @@
 </div>
 
 <script src="js/data.js?v=20261129d"></script>
-<script src="js/main.js?v=20261129b"></script>
+<script src="js/main.js?v=20261129c"></script>
 <script src="js/chat-data.js?v=20261129b"></script>
 <script src="js/chat.js?v=20261128a"></script>
 </body>

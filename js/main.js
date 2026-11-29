@@ -735,7 +735,8 @@
       var paint = STROKED[r[2]] ? 'fill="none" stroke="currentColor" stroke-width="1.8"' : 'fill="currentColor"';
       a.innerHTML =
         '<span class="ct__ic" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" ' + paint + '>' + ICON[r[2]] + '</svg></span>' +
-        '<span><span class="ct__k">' + r[0] + '</span><span class="ct__v">' + (r[3] || shown(r[1])) + '</span></span>';
+        '<span><span class="ct__k">' + r[0] + '</span><span class="ct__v">' + (r[3] || shown(r[1])) + '</span></span>' +
+        '<span class="ct__go" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span>';
       li.appendChild(a);
       host.appendChild(li);
     });
