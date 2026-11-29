@@ -1486,3 +1486,100 @@ section[tabindex='-1']:focus { outline:none; }
   .slider__track { grid-auto-flow:row; grid-auto-columns:auto; overflow:visible; margin:0; padding:0; }
   .slider__nav { display:none; }
 }
+
+/* ═══ MOCKUP PASS (About, Awards, Trainings, headings, sidebar scroll) ═══ */
+/* Two-tone section titles: the marked words type in the accent colour */
+.type > .hl { color:var(--accent); }
+/* A small label above a heading, with an accent dash */
+.eyebrow { display:flex; align-items:center; gap:12px; margin-bottom:12px; font:600 12px/1 var(--mono); letter-spacing:.28em; text-transform:uppercase; color:var(--muted); }
+.eyebrow::before { content:''; width:26px; height:2px; border-radius:2px; background:var(--accent); }
+/* A large icon beside a heading */
+.sec__head--ic { padding-left:clamp(58px,7vw,92px); }
+.sec__head--ic .sec__ic { position:absolute; left:0; top:0; width:clamp(46px,5.4vw,72px); height:clamp(46px,5.4vw,72px); filter:drop-shadow(0 6px 18px color-mix(in srgb, var(--accent) 45%, transparent)); }
+.sec__head--ic .sec__ic svg { width:100%; height:100%; }
+.sec__head--ic { position:relative; }
+
+/* About: identity, stat tiles, bio with accent bars, CV button, "Currently" strip */
+.ab__head { display:flex; flex-wrap:wrap; align-items:center; gap:18px 26px; }
+.ab__id { display:flex; align-items:center; gap:16px; }
+.ab__logo {
+  width:68px; height:68px; flex:none; padding:10px; border-radius:18px; background:#0A0A0A;
+  border:1.5px solid var(--accent); box-shadow:0 0 22px -4px color-mix(in srgb, var(--accent) 65%, transparent);
+}
+.ab__logo .mark__bg { fill:transparent; }
+.ab__logo .mark__m { stroke:#fff; }
+.ab__role { margin-top:6px; font:500 11.5px/1 var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
+.ab__role::after { content:''; display:block; width:60%; height:2px; margin-top:10px; border-radius:2px; background:linear-gradient(90deg, var(--accent), transparent); }
+.ab__stats { margin-top:0; gap:0; border:1px solid color-mix(in srgb, var(--accent) 35%, var(--line)); border-radius:16px; overflow:hidden; background:var(--surface); }
+.ab__stats > div { padding:14px 20px; min-width:128px; }
+.ab__stats > div + div { border-left:1px solid var(--line); }
+.ab__stats dt { display:flex; flex-direction:column; gap:8px; color:var(--muted); }
+.ab__stats dt svg { color:var(--accent); }
+.ab__stats dd { font-size:24px; font-weight:800; }
+.ab__bio { position:relative; padding-left:20px; }
+.ab__bio::before { content:''; position:absolute; left:0; top:.35em; width:3px; height:1.1em; border-radius:2px; background:var(--accent); }
+.ab__bio b { color:var(--accent); }
+.ab__res { margin-top:22px; }
+.ab__res .ab__cv {
+  display:inline-flex; align-items:center; gap:12px; padding:12px 18px; border-radius:999px; border:1.5px solid var(--accent);
+  color:var(--text); font-weight:700; background:color-mix(in srgb, var(--accent) 6%, transparent);
+  box-shadow:0 0 22px -8px color-mix(in srgb, var(--accent) 70%, transparent);
+  transition:background var(--t-ui) var(--ease-soft);
+}
+.ab__res .ab__cv svg:first-child { color:var(--accent); }
+.ab__res .ab__cv:hover { background:color-mix(in srgb, var(--accent) 16%, transparent); }
+.ab__bottom > div:first-child { padding:18px 22px; border-radius:18px; border:1px solid color-mix(in srgb, var(--accent) 35%, var(--line)); background:var(--surface); }
+.now__label { display:flex; align-items:center; gap:10px; color:var(--muted); }
+.now__label::before { content:'///'; color:var(--accent); font-weight:700; letter-spacing:-.05em; }
+.now__ic { color:var(--accent); border-color:color-mix(in srgb, var(--accent) 35%, var(--line)); background:color-mix(in srgb, var(--accent) 10%, var(--surface)); }
+@media (min-width:768px) { .now__i + .now__i { padding-left:34px; border-left:1px solid var(--line); } }
+.trait button { border-color:color-mix(in srgb, var(--accent) 40%, var(--line)); }
+
+/* Awards: glowing card, gold-lit certificate, date pill, program badge */
+.feat {
+  border-color:color-mix(in srgb, var(--accent) 45%, var(--line));
+  box-shadow:0 0 0 1px color-mix(in srgb, var(--accent) 12%, transparent), 0 24px 60px -24px color-mix(in srgb, var(--accent) 55%, transparent);
+}
+.feat__cert { border:2px solid #E8A13C; box-shadow:0 0 30px -6px rgba(232,161,60,.6); }
+.feat__meta {
+  display:inline-flex; align-items:center; gap:8px; padding:7px 14px; border-radius:999px;
+  border:1px solid color-mix(in srgb, var(--accent) 60%, transparent); background:color-mix(in srgb, var(--accent) 10%, transparent);
+}
+.feat__body .link { padding:10px 18px; border-radius:999px; border:1.5px solid var(--accent); }
+.feat__row { display:flex; align-items:center; gap:22px; margin-top:24px; width:100%; }
+.feat__row .feat__photos { margin-top:0; }
+.feat__photos button { border:2px solid color-mix(in srgb, var(--accent) 70%, transparent); }
+.feat__badge { display:flex; flex-direction:column; align-items:center; text-align:center; flex:none; }
+.feat__badge svg { width:110px; height:74px; }
+.feat__badge b { margin-top:4px; font-size:20px; font-weight:800; color:var(--accent); }
+.feat__badge span { font-size:13.5px; color:var(--muted); }
+@media (min-width:1024px) {
+  .feat__row { flex:1 1 auto; min-height:200px; align-items:stretch; }
+  .feat__row .feat__badge { align-self:center; }
+}
+
+/* Trainings: glowing card, accent bar on the title, icon rows, framed certificate */
+.tr__row { border-color:color-mix(in srgb, var(--accent) 40%, var(--line)); box-shadow:0 20px 50px -26px color-mix(in srgb, var(--accent) 55%, transparent); }
+.tr__t { position:relative; padding-left:16px; }
+.tr__t::before { content:''; position:absolute; left:0; top:.15em; bottom:.15em; width:4px; border-radius:2px; background:var(--accent); }
+.tr__head { flex-direction:column; align-items:flex-start; gap:12px; }
+.tr__date, .tr__org { display:flex; align-items:center; gap:9px; }
+.tr__date { font-size:13px; color:var(--muted); }
+.tr__date svg, .tr__org svg { color:var(--accent); flex:none; }
+.tr__org { font-weight:500; color:var(--muted); }
+.tr__img { border:2px solid color-mix(in srgb, var(--accent) 70%, transparent); box-shadow:0 0 30px -8px color-mix(in srgb, var(--accent) 60%, transparent); }
+.tr__txt .link { margin-top:18px; padding:10px 18px; border-radius:999px; border:1.5px solid var(--accent); }
+
+/* Sidebar index: an orange scroll bar when the list is taller than the panel */
+@media (min-width:1024px) {
+  .nav__links { scrollbar-width:thin; scrollbar-color:var(--accent) transparent; }
+  .nav__links::-webkit-scrollbar { width:4px; }
+  .nav__links::-webkit-scrollbar-thumb { border-radius:4px; background:linear-gradient(var(--accent), color-mix(in srgb, var(--accent) 30%, transparent)); }
+  .nav__links::-webkit-scrollbar-track { background:transparent; }
+}
+@media (max-width:640px) {
+  .ab__stats { display:grid; grid-template-columns:1fr 1fr; width:100%; }
+  .ab__stats > div + div { border-left:0; }
+  .ab__stats > div:nth-child(even) { border-left:1px solid var(--line); }
+  .ab__stats > div:nth-child(n+3) { border-top:1px solid var(--line); }
+}

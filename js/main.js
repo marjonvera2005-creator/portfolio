@@ -139,9 +139,12 @@
       var text = [].slice.call(h.childNodes).map(function (node) {
         return node.nodeName === 'BR' ? ' ' : node.textContent;
       }).join('').replace(/\s+/g, ' ').trim();
-      text.split('').forEach(function (c) {
+      // data-hl="words": those letters type in the accent colour (two-tone title)
+      var hl = h.getAttribute('data-hl'), from = hl ? text.lastIndexOf(hl) : -1;
+      text.split('').forEach(function (c, k) {
         var s = document.createElement('span');
         s.textContent = c; i++;
+        if (from > -1 && k >= from) s.className = 'hl';
         type.appendChild(s);
       });
       sr.textContent = text;

@@ -44,7 +44,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%230A0A0A'/%3E%3Cpath d='M7 14V7h7M33 26v7h-7' fill='none' stroke='%23FF6B2C' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M12.5 28V13l7.5 9 7.5-9v15' fill='none' stroke='%23fff' stroke-width='3.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 
 <!-- ?v= makes browsers fetch the new file after a change; bump it on every update -->
-<link rel="stylesheet" href="css/styles.css?v=20261129g">
+<link rel="stylesheet" href="css/styles.css?v=20261129i">
 <!-- Apply the remembered sidebar state before the first paint, so it doesn't jump -->
 <script>try { if (localStorage.getItem('mv_side') === 'collapsed') document.documentElement.setAttribute('data-side', 'collapsed'); } catch (e) {}</script>
 <!-- Without JavaScript the loading screen could never leave, so it never shows -->
@@ -329,23 +329,29 @@
   <!-- ═══ ABOUT ═══ -->
   <section class="sec wrap" id="about">
     <div class="sec__head" data-rv>
-      <h2 class="h2" data-type>Builder. Problem solver.</h2>
+      <p class="eyebrow">About me</p>
+      <h2 class="h2" data-type data-hl="Problem solver.">Builder. Problem solver.</h2>
       <p class="motto">Curious by default.<svg class="motto__line" viewBox="0 0 220 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12C48 5 118 2 217 6c-62 1-118 3-168 8"/></svg></p>
     </div>
 
     <div class="ab__top rv-d1" data-rv>
       <div>
-        <p class="ab__name">MARJON C. VERA</p>
-        <dl class="ab__stats">
-          <div><dt>Projects</dt><dd>9</dd></div>
-          <div><dt>Certificates</dt><dd>5</dd></div>
-          <div><dt>Intl. award</dt><dd>1</dd></div>
-          <div><dt>Based in</dt><dd>Naval, Biliran</dd></div>
-        </dl>
+        <div class="ab__head">
+          <div class="ab__id">
+            <span class="ab__logo" aria-hidden="true"><svg class="mark" viewBox="0 0 40 40"><rect class="mark__bg" width="40" height="40" rx="11"/><path class="mark__box" d="M7 14V7h7M33 26v7h-7"/><path class="mark__m" d="M12.5 28V13l7.5 9 7.5-9v15"/></svg></span>
+            <div><p class="ab__name">MARJON C. VERA</p><p class="ab__role">BS Computer Science student</p></div>
+          </div>
+          <dl class="ab__stats">
+            <div><dt><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></svg>Projects</dt><dd>9</dd></div>
+            <div><dt><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="m8.5 13.5-1.5 7.5 5-2.5 5 2.5-1.5-7.5"/></svg>Certificates</dt><dd>5</dd></div>
+            <div><dt><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8v5a4 4 0 0 1-8 0V3Z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3M12 12v4M9 21h6l-.7-3.4H9.7L9 21Z"/></svg>Intl. award</dt><dd>1</dd></div>
+            <div><dt><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>Based in</dt><dd>Naval, Biliran</dd></div>
+          </dl>
+        </div>
         <p class="ab__bio">I'm a BS Computer Science student who ended up on <b>both sides of the stack</b> because the projects I cared about needed both.</p>
         <p class="ab__bio">The work I return to has a common shape: a judgment a person has to make in the moment, quickly and with incomplete information — is this student coming in or going out, what is in the path ahead and how far away, is this banana still worth keeping. Software is good at the repetition and the measuring; the interesting part is deciding how much of the judgment to take over, and where to leave the person in the loop.</p>
         <p class="ab__bio">I received the <b>Best Emerging Markets Machine Learning Architect Award (International)</b> for academic excellence in my third year at Biliran Province State University, and I've completed training in IT immersion at the University of Danang and Cisco's Networking Basics.</p>
-        <p class="ab__res">Want the one-page version? <a href="cv/Marjon-Vera-CV.pdf" target="_blank" rel="noopener">Download my CV (PDF)</a></p>
+        <p class="ab__res"><a class="ab__cv" href="cv/Marjon-Vera-CV.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg><span>Download my CV (PDF)</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a></p>
       </div>
     </div>
 
@@ -367,7 +373,7 @@
        projects from that year (each opens its case study). -->
   <section class="sec wrap" id="journey">
     <div class="sec__head" data-rv>
-      <h2 class="h2" data-type>How I got here</h2>
+      <h2 class="h2" data-type data-hl="here">How I got here</h2>
       <p class="lede">From a first-year student to a developer a real store pays: the path so far, year by year.</p>
       <p class="motto">One step at a time.<svg class="motto__line" viewBox="0 0 220 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12C48 5 118 2 217 6c-62 1-118 3-168 8"/></svg></p>
     </div>
@@ -433,8 +439,9 @@
 
   <!-- ═══ AWARDS ═══ -->
   <section class="sec sec--band wrap" id="awards">
-    <div class="sec__head" data-rv>
-      <h2 class="h2" data-type>Awards and achievements</h2>
+    <div class="sec__head sec__head--ic" data-rv>
+      <span class="sec__ic"><svg aria-hidden="true" viewBox="0 0 48 48"><defs><linearGradient id="gT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB15C"/><stop offset="1" stop-color="#E8590C"/></linearGradient></defs><path d="M15 5h18v11a9 9 0 0 1-18 0V5Z" fill="url(#gT)"/><path d="M15 9H8v4a7 7 0 0 0 7 7M33 9h7v4a7 7 0 0 1-7 7" fill="none" stroke="url(#gT)" stroke-width="3"/><path d="M21 25h6v8h-6z" fill="#E8590C"/><rect x="14" y="33" width="20" height="6" rx="2" fill="url(#gT)"/></svg></span>
+      <h2 class="h2" data-type data-hl="achievements">Awards and achievements</h2>
       <p class="lede">Recognition for academic excellence in BS Computer Science, with the certificate and the award card from the ceremony.</p>
       <p class="motto">Earned, not given.<svg class="motto__line" viewBox="0 0 220 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12C48 5 118 2 217 6c-62 1-118 3-168 8"/></svg></p>
     </div>
@@ -444,13 +451,15 @@
         <img src="Images/web/cert-ml.jpg" data-certkey="ml" width="1100" height="792" alt="Certificate for the Best Emerging Markets Machine Learning Architect Award, awarded to Marjon C. Vera." loading="lazy" decoding="async">
       </button>
       <div class="feat__body">
-        <p class="feat__meta">International · 25 May 2026</p>
+        <p class="feat__meta"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5-4.9-4.5 6.6-.8L12 2.5Z"/></svg>International · 25 May 2026</p>
         <h3 class="feat__t">Best Emerging Markets Machine Learning Architect Award</h3>
         <p class="feat__p">Given for achieving Academic Excellence in the third year level of the BS Computer Science program, at the Biliran Province State University Recognition Program.</p>
         <button class="link" type="button" data-cert="ml" data-title="Best Emerging Markets Machine Learning Architect Award (International)" data-sub="Biliran Province State University · 25 May 2026">View certificate <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></button>
-        <ul class="feat__photos">
+        <div class="feat__row"><ul class="feat__photos">
             <li><button type="button" data-cert="award-4" data-title="Best Emerging Markets Machine Learning Architect Award (International)" data-sub="The Recognition Day award card · BiPSU, May 2026" aria-label="View photo: The Recognition Day award card"><img src="Images/web/award-4.jpg" data-certkey="award-4" width="750" height="1000" alt="The Recognition Day award card naming Marjon C. Vera." loading="lazy" decoding="async"></button></li>
         </ul>
+          <p class="feat__badge"><svg aria-hidden="true" viewBox="0 0 120 80"><g fill="none" stroke="#E8A13C" stroke-width="3" stroke-linecap="round"><path d="M38 72C18 62 12 40 20 18M82 72c20-10 26-32 18-54"/></g><g fill="#E8A13C"><ellipse cx="18" cy="30" rx="6" ry="3" transform="rotate(-60 18 30)"/><ellipse cx="17" cy="42" rx="6" ry="3" transform="rotate(-80 17 42)"/><ellipse cx="20" cy="54" rx="6" ry="3" transform="rotate(-100 20 54)"/><ellipse cx="27" cy="64" rx="6" ry="3" transform="rotate(-130 27 64)"/><ellipse cx="102" cy="30" rx="6" ry="3" transform="rotate(60 102 30)"/><ellipse cx="103" cy="42" rx="6" ry="3" transform="rotate(80 103 42)"/><ellipse cx="100" cy="54" rx="6" ry="3" transform="rotate(100 100 54)"/><ellipse cx="93" cy="64" rx="6" ry="3" transform="rotate(130 93 64)"/></g><path d="M50 18h20v8a10 10 0 0 1-20 0v-8Z" fill="#FF8A3C"/><path d="M57 36h6v8h-6zM52 44h16v5H52z" fill="#E8590C"/></svg><b>BiPSU</b><span>Recognition Program</span></p>
+        </div>
       </div>
     </article>
 
@@ -458,8 +467,9 @@
 
   <!-- ═══ TRAININGS ═══ -->
   <section class="sec wrap" id="trainings">
-    <div class="sec__head" data-rv>
-      <h2 class="h2" data-type>Trainings &amp; certifications</h2>
+    <div class="sec__head sec__head--ic" data-rv>
+      <span class="sec__ic"><svg aria-hidden="true" viewBox="0 0 48 48"><defs><linearGradient id="gC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB15C"/><stop offset="1" stop-color="#E8590C"/></linearGradient></defs><path d="M24 8 3 18l21 10 21-10L24 8Z" fill="url(#gC)"/><path d="M11 23v9c0 3 6 6 13 6s13-3 13-6v-9l-13 6-13-6Z" fill="#E8590C"/><path d="M43 19v12" stroke="#FFB15C" stroke-width="2.5" stroke-linecap="round"/><circle cx="43" cy="33" r="2.5" fill="#FFB15C"/></svg></span>
+      <h2 class="h2" data-type data-hl="certifications">Trainings &amp; certifications</h2>
       <p class="lede">Programs and courses that shaped my technical foundation, each with its certificate.</p>
       <p class="motto">Always learning.<svg class="motto__line" viewBox="0 0 220 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12C48 5 118 2 217 6c-62 1-118 3-168 8"/></svg></p>
     </div>
@@ -470,9 +480,9 @@
           <div class="tr__txt">
             <div class="tr__head">
               <h3 class="tr__t">Immersion Program in Information Technology</h3>
-              <span class="tr__date">02–15 Mar 2026</span>
+              <span class="tr__date"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>02–15 Mar 2026</span>
             </div>
-            <p class="tr__org">Software Development Centre · The University of Danang, Vietnam</p>
+            <p class="tr__org"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>Software Development Centre · The University of Danang, Vietnam</p>
             <p class="tr__p">A two-week international immersion program at the Software Development Centre, University of Danang. Two weeks of working alongside a different engineering culture, which is the fastest way to notice which of your habits are actually just local convention.</p>
             <button class="link" type="button" data-cert="sdc" data-title="Immersion Program in Information Technology" data-sub="Software Development Centre, The University of Danang · March 2026">
               Certificate of completion
@@ -488,9 +498,9 @@
           <div class="tr__txt">
             <div class="tr__head">
               <h3 class="tr__t">Networking Basics</h3>
-              <span class="tr__date">09 May 2026</span>
+              <span class="tr__date"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>09 May 2026</span>
             </div>
-            <p class="tr__org">Cisco Networking Academy</p>
+            <p class="tr__org"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>Cisco Networking Academy</p>
             <p class="tr__p">Student-level credential covering network communication and types, standards and protocols, Ethernet, IPv4 and IPv6 addressing, routing between networks, connectivity troubleshooting, and configuring a wireless router securely. I took it because a system that runs on one laptop and a system that runs on a network are not the same system.</p>
             <button class="link" type="button" data-cert="cisco" data-title="Networking Basics — Course Completion" data-sub="Cisco Networking Academy · 09 May 2026">
               Certificate of completion
@@ -506,9 +516,9 @@
           <div class="tr__txt">
             <div class="tr__head">
               <h3 class="tr__t">Networking Basics Certificate</h3>
-              <span class="tr__date">09 May 2026</span>
+              <span class="tr__date"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>09 May 2026</span>
             </div>
-            <p class="tr__org">Cisco Networking Academy</p>
+            <p class="tr__org"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>Cisco Networking Academy</p>
             <p class="tr__p">The certificate awarded by Cisco Networking Academy for completing Networking Basics through the Cisco Networking Academy program, signed by its director and carrying its own certificate ID, so anyone can check it.</p>
             <button class="link" type="button" data-cert="cisco-award" data-title="Networking Basics Certificate" data-sub="Cisco Networking Academy · 09 May 2026">
               View certificate
@@ -524,9 +534,9 @@
           <div class="tr__txt">
             <div class="tr__head">
               <h3 class="tr__t">Integrated OS — Be More Digi-TALINO</h3>
-              <span class="tr__date">05 Sep 2025</span>
+              <span class="tr__date"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>05 Sep 2025</span>
             </div>
-            <p class="tr__org">Integrated Office Solutions, Inc.</p>
+            <p class="tr__org"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>Integrated Office Solutions, Inc.</p>
             <p class="tr__p">A digital literacy webinar on productivity applications, digital communication, conducting smart research, and data safety and security — the operational habits that sit underneath any technical work.</p>
             <button class="link" type="button" data-cert="ios" data-title="Integrated OS — Be More Digi-TALINO" data-sub="Integrated Office Solutions, Inc. · 05 September 2025">
               Certificate of participation
@@ -542,9 +552,9 @@
           <div class="tr__txt">
             <div class="tr__head">
               <h3 class="tr__t">Introduction to AI Literacy and Responsible Use</h3>
-              <span class="tr__date">14 Sep 2026</span>
+              <span class="tr__date"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>14 Sep 2026</span>
             </div>
-            <p class="tr__org">CHED ACHIEVE · Mapúa University, in collaboration with Arizona State University</p>
+            <p class="tr__org"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>CHED ACHIEVE · Mapúa University, in collaboration with Arizona State University</p>
             <p class="tr__p">A CHED-endorsed micro-credential on foundational AI literacy and the ethical, responsible use of AI systems — the kind of baseline literacy that matters directly to someone building on-device ML for people who can't verify its output themselves.</p>
             <button class="link" type="button" data-cert="ailit" data-title="Introduction to AI Literacy and Responsible Use" data-sub="CHED ACHIEVE · Mapúa University, in collaboration with Arizona State University · 14 September 2026">
               Certificate of completion
@@ -732,7 +742,7 @@
 </div>
 
 <script src="js/data.js?v=20261129d"></script>
-<script src="js/main.js?v=20261129a"></script>
+<script src="js/main.js?v=20261129b"></script>
 <script src="js/chat-data.js?v=20261129b"></script>
 <script src="js/chat.js?v=20261128a"></script>
 </body>
