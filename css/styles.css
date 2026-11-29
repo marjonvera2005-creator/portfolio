@@ -734,22 +734,23 @@ section[tabindex='-1']:focus { outline:none; }
 }
 .skill {
   padding:22px 22px 24px; border-radius:16px;
-  background:var(--surface); border:1px solid var(--line);
+  background:var(--surface); border:1px solid color-mix(in srgb, var(--accent) 22%, var(--line));
   transition:border-color var(--t-ui) var(--ease-soft);
 }
-.skill:hover { border-color:var(--line-2); }
+.skill:hover { border-color:color-mix(in srgb, var(--accent) 45%, var(--line)); }
 .skill__t { display:flex; align-items:center; gap:10px; font-size:18px; font-weight:700; letter-spacing:-.01em; }
 .skill__ic { display:grid; place-items:center; color:var(--accent); }
 .pills { margin-top:18px; display:flex; flex-wrap:wrap; gap:8px; }
+/* Every skill has its own icon, in a pill with a warm accent outline */
 .pill {
-  display:inline-flex; align-items:center; gap:8px;
-  padding:7px 13px 7px 10px; border-radius:999px;
-  background:var(--surface-2); border:1px solid var(--line);
+  display:inline-flex; align-items:center; gap:9px;
+  padding:8px 14px 8px 11px; border-radius:999px;
+  background:var(--surface-2); border:1px solid color-mix(in srgb, var(--accent) 28%, var(--line));
   font-size:14px; font-weight:500; line-height:1.2;
   transition:border-color var(--t-ui) var(--ease-soft);
 }
-.pill:hover { border-color:var(--line-2); }
-.pill svg { width:16px; height:16px; flex:none; }
+.pill:hover { border-color:color-mix(in srgb, var(--accent) 60%, var(--line)); }
+.pill svg { width:18px; height:18px; flex:none; }
 .pill--plain { padding-left:13px; color:var(--muted); }
 
 /* ═══ ABOUT ═══════════════════════════════════════════════════════════ */
