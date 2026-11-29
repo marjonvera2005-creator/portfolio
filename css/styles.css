@@ -1561,7 +1561,7 @@ section[tabindex='-1']:focus { outline:none; }
 /* Trainings: glowing card, accent bar on the title, icon rows, framed certificate */
 .tr__row { border-color:color-mix(in srgb, var(--accent) 40%, var(--line)); box-shadow:0 20px 50px -26px color-mix(in srgb, var(--accent) 55%, transparent); }
 .tr__t { position:relative; padding-left:16px; }
-.tr__t::before { content:''; position:absolute; left:0; top:.15em; bottom:.15em; width:4px; border-radius:2px; background:var(--accent); }
+.tr__t::before { content:''; position:absolute; left:0; top:.2em; width:3px; height:1em; border-radius:2px; background:var(--accent); }
 .tr__head { flex-direction:column; align-items:flex-start; gap:12px; }
 .tr__date, .tr__org { display:flex; align-items:center; gap:9px; }
 .tr__date { font-size:13px; color:var(--muted); }
